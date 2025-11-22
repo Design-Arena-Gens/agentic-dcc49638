@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+:root {
+  --background: #020617;
+  --foreground: #f8fafc;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-display: var(--font-geist-sans);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), system-ui, -apple-system, BlinkMacSystemFont,
+    'Segoe UI', sans-serif;
+}
+
+.recharts-default-tooltip {
+  border-radius: 12px !important;
+  border: 1px solid rgba(94, 234, 212, 0.2) !important;
+  background-color: rgba(2, 6, 23, 0.85) !important;
+  backdrop-filter: blur(8px);
+}
